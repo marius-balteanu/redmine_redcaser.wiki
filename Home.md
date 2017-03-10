@@ -1,6 +1,26 @@
-Redcaser is a Redmine plugin, forked from redcase, whose sole purpose is to organize test cases. When this plugin is correctly configured to your Redmine instance and project, he should be displayed as tab next to the others, like so:
+# How to create a Suite
+* Go to Test Cases
+* Select Test cases tab
+* Click on Add test suite
 
-Redcase has two parts: the Test cases tab, that is about creating the Suites in which the testcase will be organized to cover your projects’ features, and the Test Execution & Results in which, as the name suggested, we create the Executions Suites and then we ran the test cases.
+# How to create a new Testcase 
+* Add a new issue
+* Choose the tracker: Test Case
+* Fill in the required options
+* Associate to a suite and click save
 
-A test case, in this plugin, is a new type of tracker, called Test Case, that has 3 new fields, type textarea : Preconditions, Steps, Expected Results. The approach is minimalistic, and each field should be filled with relevant content.
-A test case needs to belong to a Suite, so the first thing you should add, is a at least one Suite, in the Test Cases tab.
+# How to move test cases between suites
+* Go to Test Cases
+* Select Test cases tab
+* Use the drag n drop arrow _-or-_ edit the issue(testcase) and change the suite
+
+# How to create a version
+* Hover over the **+** (Add) sign, and choose **New version**
+* FIll in the required fields
+* Click create.
+
+# How to create a new Test Execution
+* Go to Test Cases
+* Select Test Execution & Results tab
+* Click on the Add execution suite
+* Configure it by selecting the version, choosing the environment, and the desired query that holds your testcases.
